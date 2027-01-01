@@ -27,8 +27,10 @@
       'portfolio.filters.graphics': 'Computer Graphics',
       'portfolio.filters.engine': 'Unity/Unreal',
       'portfolio.filters.others': 'Others',
-      'portfolio.items.snake.title': 'Snake Engine',
-      'portfolio.items.snake.desc': 'Custom 2D Game Engine',
+      'portfolio.items.depengs.title': 'Tower Depengs',
+      'portfolio.items.depengs.desc': 'Tower Defense · Jin Engine',
+      'portfolio.items.jin.title': 'Jin Engine',
+      'portfolio.items.jin.desc': 'Custom 2D Game Engine',
       'portfolio.items.gfx1.title': 'PBR, IBL Simulator',
       'portfolio.items.gfx1.desc': 'Custom Engine, OpenGL, PBR, IBL',
       'portfolio.items.blog.title': 'Unity: URP optimization/bug fix',
@@ -150,8 +152,10 @@
     'portfolio.filters.engine': 'Unity/Unreal',
     'portfolio.filters.others': '기타',
 
-    'portfolio.items.snake.title': 'Snake Engine',
-    'portfolio.items.snake.desc': '커스텀 2D 게임 엔진',
+    'portfolio.items.depengs.title': '타워디펭스',
+    'portfolio.items.depengs.desc': '타워 디펜스 · Jin Engine',
+    'portfolio.items.jin.title': 'Jin Engine',
+    'portfolio.items.jin.desc': '커스텀 2D 게임 엔진',
 
     'portfolio.items.gfx1.title': 'PBR, IBL 시뮬레이터',
     'portfolio.items.gfx1.desc': '커스텀 엔진, OpenGL, PBR, IBL',
@@ -274,85 +278,85 @@
   };
 
 
-dict.en['details.snake.title'] = 'Snake Engine';
-dict.en['details.snake.subtitle'] = 'Game Engine';
+dict.en['details.jin.title'] = 'Jin Engine (formerly Snake Engine)';
+dict.en['details.jin.subtitle'] = 'Game Engine';
 
-dict.en['details.snake.p1'] = "SNAKE_ENGINE is a lightweight C++ game engine that I personally designed and implemented. It integrates 2D rendering, input, sound, text, collision, and state management into a single framework based on OpenGL 4.6. It supports advanced optimizations such as runtime glyph baking, batching & instancing, and frustum culling/spatial hashing.";
-dict.en['details.snake.p2'] = "While working at DigiPen Academy, I realized that the C++ framework provided to students was only distributed as a .lib file. This meant students could not optimize performance or extend functionality since the source code was inaccessible. To address this limitation, I decided to build my own engine from the ground up — one where the entire source is open, debuggable, and modifiable at any time.";
-dict.en['details.snake.p3'] = "The engine was built with a focus on learnability and debugging accessibility, designed around exposed headers and a resource registry system. Through sample projects, users can immediately test rendering pipelines, collision systems, and text rendering. It can also be compiled as a static library (.lib) and linked to external projects.";
+dict.en['details.jin.p1'] = "Jin Engine is a lightweight C++ game engine that I personally designed and implemented. It integrates 2D rendering, input, sound, text, collision, and state management into a single framework based on OpenGL 4.6. It supports advanced optimizations such as runtime glyph baking, batching & instancing, and frustum culling/spatial hashing.";
+dict.en['details.jin.p2'] = "While working at DigiPen Academy, I realized that the C++ framework provided to students was only distributed as a .lib file. This meant students could not optimize performance or extend functionality since the source code was inaccessible. To address this limitation, I decided to build my own engine from the ground up — one where the entire source is open, debuggable, and modifiable at any time.";
+dict.en['details.jin.p3'] = "The engine was built with a focus on learnability and debugging accessibility, designed around exposed headers and a resource registry system. Through sample projects, users can immediately test rendering pipelines, collision systems, and text rendering. It can also be compiled as a static library (.lib) and linked to external projects.";
 
-dict.en['details.snake.featuresTitle'] = 'Key Features';
-dict.en['details.snake.feature1']  = 'State Transition Framework: Manageable at Load/Init/Update/Draw/Free/Unload level';
-dict.en['details.snake.feature2']  = 'Rendering Optimization: Batching identical Mesh/Material pairs, instancing';
-dict.en['details.snake.feature3']  = 'Camera & Frustum Culling: Camera2D–based off–screen object culling';
-dict.en['details.snake.feature4']  = 'Text Engine: FreeType runtime glyph baking (alignment & multi-line support)';
-dict.en['details.snake.feature5']  = 'Collision System: AABB/Circle colliders + Spatial Hash Grid + group/mask filtering';
-dict.en['details.snake.feature6']  = 'Sound: miniaudio–based playback/pause with tag–level controls';
-dict.en['details.snake.feature7']  = 'Asynchronous Loading: Background resource loading with progress tracking';
-dict.en['details.snake.feature8']  = 'Debug Draw & Logger: Collision visualization and unified log levels';
+dict.en['details.jin.featuresTitle'] = 'Key Features';
+dict.en['details.jin.feature1']  = 'State Transition Framework: Manageable at Load/Init/Update/Draw/Free/Unload level';
+dict.en['details.jin.feature2']  = 'Rendering Optimization: Batching identical Mesh/Material pairs, instancing';
+dict.en['details.jin.feature3']  = 'Camera & Frustum Culling: Camera2D–based off–screen object culling';
+dict.en['details.jin.feature4']  = 'Text Engine: FreeType runtime glyph baking (alignment & multi-line support)';
+dict.en['details.jin.feature5']  = 'Collision System: AABB/Circle colliders + Spatial Hash Grid + group/mask filtering';
+dict.en['details.jin.feature6']  = 'Sound: miniaudio–based playback/pause with tag–level controls';
+dict.en['details.jin.feature7']  = 'Asynchronous Loading: Background resource loading with progress tracking';
+dict.en['details.jin.feature8']  = 'Debug Draw & Logger: Collision visualization and unified log levels';
 
-dict.en['details.snake.archTitle'] = 'Architecture Overview';
-dict.en['details.snake.arch1'] = 'WindowManager — GLFW/GLAD initialization, events, swap/clear';
-dict.en['details.snake.arch2'] = 'InputManager — Key/mouse input, scroll, world coordinate conversion';
-dict.en['details.snake.arch3'] = 'SoundManager — Sound loading, playback, and instance management';
-dict.en['details.snake.arch4'] = 'RenderManager — Resource registry, batching/instancing, debug drawing';
-dict.en['details.snake.arch5'] = 'StateManager — GameState switching, updating, and drawing';
-dict.en['details.snake.arch6'] = 'ObjectManager — Object lifecycle, collision, and render submission';
+dict.en['details.jin.archTitle'] = 'Architecture Overview';
+dict.en['details.jin.arch1'] = 'WindowManager — GLFW/GLAD initialization, events, swap/clear';
+dict.en['details.jin.arch2'] = 'InputManager — Key/mouse input, scroll, world coordinate conversion';
+dict.en['details.jin.arch3'] = 'SoundManager — Sound loading, playback, and instance management';
+dict.en['details.jin.arch4'] = 'RenderManager — Resource registry, batching/instancing, debug drawing';
+dict.en['details.jin.arch5'] = 'StateManager — GameState switching, updating, and drawing';
+dict.en['details.jin.arch6'] = 'ObjectManager — Object lifecycle, collision, and render submission';
 
-dict.en['details.snake.p4'] = 'The engine is still under continuous development, and has been validated through sample projects that demonstrate rendering, collision, text, and sound features within actual game scenes.';
+dict.en['details.jin.p4'] = 'The engine is still under continuous development, and has been validated through sample projects that demonstrate rendering, collision, text, and sound features within actual game scenes.';
 
-dict.en['details.snake.badges.releaseAlt'] = 'Latest release';
-dict.en['details.snake.badges.changelogAlt'] = 'Changelog';
+dict.en['details.jin.badges.releaseAlt'] = 'Latest release';
+dict.en['details.jin.badges.changelogAlt'] = 'Changelog';
 
-dict.en['details.snake.info.title']    = 'Project information';
-dict.en['details.snake.info.category'] = 'Category';
-dict.en['details.snake.info.categoryV']= '2D Game Engine';
-dict.en['details.snake.info.team']     = 'Team size';
-dict.en['details.snake.info.teamV']    = '1 Dev';
-dict.en['details.snake.info.date']     = 'Project date';
-dict.en['details.snake.info.dateV']    = 'Jul 2025 -';
-dict.en['details.snake.info.url']      = 'Project URL';
-dict.en['details.snake.info.download'] = 'Download Project';
+dict.en['details.jin.info.title']    = 'Project information';
+dict.en['details.jin.info.category'] = 'Category';
+dict.en['details.jin.info.categoryV']= '2D Game Engine';
+dict.en['details.jin.info.team']     = 'Team size';
+dict.en['details.jin.info.teamV']    = '1 Dev';
+dict.en['details.jin.info.date']     = 'Project date';
+dict.en['details.jin.info.dateV']    = 'Jul 2025 -';
+dict.en['details.jin.info.url']      = 'Project URL';
+dict.en['details.jin.info.download'] = 'Download Project';
 
-dict.ko['details.snake.title'] = 'Snake Engine';
-dict.ko['details.snake.subtitle'] = '게임 엔진';
+dict.ko['details.jin.title'] = 'Jin Engine (formerly Snake Engine)';
+dict.ko['details.jin.subtitle'] = '게임 엔진';
 
-dict.ko['details.snake.p1'] = "SNAKE_ENGINE은 제가 직접 설계·구현한 경량 C++ 게임 엔진으로, OpenGL 4.6 기반 2D 렌더링, 입력, 사운드, 텍스트, 충돌, 상태 관리를 하나의 프레임워크로 통합했습니다. 런타임 글리프 베이킹, 배칭 및 인스턴싱, 프러스텀 컬링/공간 해싱 등 최적화 기법을 지원합니다.";
-dict.ko['details.snake.p2'] = "현재 근무 중인 DigiPen Academy에서는 학생들에게 C++ 프레임워크를 .lib 파일 형태로만 제공하고 있습니다. 이 때문에 성능 최적화가 불가능하고, 기능 추가도 어려우며, 디버깅 역시 제한적이라는 문제를 직접 경험했습니다. 이러한 한계를 개선하기 위해, 언제든 내부 소스를 들여다보고 자유롭게 수정할 수 있는 엔진을 처음부터 직접 설계하고 개발하게 되었습니다.";
-dict.ko['details.snake.p3'] = "엔진은 학습·디버깅 용이성을 중시해 공개 헤더/리소스 레지스트리 구조로 설계했습니다. 샘플 프로젝트를 통해 렌더링 파이프라인과 충돌 시스템, 텍스트 렌더링을 즉시 확인할 수 있고, 정적 라이브러리(.lib)로 빌드해 외부 프로젝트에 연결하는 것도 가능합니다.";
+dict.ko['details.jin.p1'] = "Jin Engine은 제가 직접 설계·구현한 경량 C++ 게임 엔진으로, OpenGL 4.6 기반 2D 렌더링, 입력, 사운드, 텍스트, 충돌, 상태 관리를 하나의 프레임워크로 통합했습니다. 런타임 글리프 베이킹, 배칭 및 인스턴싱, 프러스텀 컬링/공간 해싱 등 최적화 기법을 지원합니다.";
+dict.ko['details.jin.p2'] = "현재 근무 중인 DigiPen Academy에서는 학생들에게 C++ 프레임워크를 .lib 파일 형태로만 제공하고 있습니다. 이 때문에 성능 최적화가 불가능하고, 기능 추가도 어려우며, 디버깅 역시 제한적이라는 문제를 직접 경험했습니다. 이러한 한계를 개선하기 위해, 언제든 내부 소스를 들여다보고 자유롭게 수정할 수 있는 엔진을 처음부터 직접 설계하고 개발하게 되었습니다.";
+dict.ko['details.jin.p3'] = "엔진은 학습·디버깅 용이성을 중시해 공개 헤더/리소스 레지스트리 구조로 설계했습니다. 샘플 프로젝트를 통해 렌더링 파이프라인과 충돌 시스템, 텍스트 렌더링을 즉시 확인할 수 있고, 정적 라이브러리(.lib)로 빌드해 외부 프로젝트에 연결하는 것도 가능합니다.";
 
-dict.ko['details.snake.featuresTitle'] = '주요 기능';
-dict.ko['details.snake.feature1']  = '상태 전환 프레임워크: Load/Init/Update/Draw/Free/Unload 단위 관리';
-dict.ko['details.snake.feature2']  = '렌더링 최적화: 동일 Mesh/Material 배칭, 인스턴싱';
-dict.ko['details.snake.feature3']  = '카메라 & 프러스텀 컬링: Camera2D 기반 화면 외부 오브젝트 컬링';
-dict.ko['details.snake.feature4']  = '텍스트 엔진: FreeType 런타임 글리프 베이킹(정렬/멀티라인 지원)';
-dict.ko['details.snake.feature5']  = '충돌 시스템: AABB/원형 콜라이더 + Spatial Hash Grid + 그룹/마스크';
-dict.ko['details.snake.feature6']  = '사운드: miniaudio 기반 재생/일시정지/태그 단위 제어';
-dict.ko['details.snake.feature7']  = '비동기 로딩: 백그라운드 리소스 로딩과 진행률 추적';
-dict.ko['details.snake.feature8']  = '디버그 드로우 & 로거: 충돌 시각화, 통합 로그 레벨';
+dict.ko['details.jin.featuresTitle'] = '주요 기능';
+dict.ko['details.jin.feature1']  = '상태 전환 프레임워크: Load/Init/Update/Draw/Free/Unload 단위 관리';
+dict.ko['details.jin.feature2']  = '렌더링 최적화: 동일 Mesh/Material 배칭, 인스턴싱';
+dict.ko['details.jin.feature3']  = '카메라 & 프러스텀 컬링: Camera2D 기반 화면 외부 오브젝트 컬링';
+dict.ko['details.jin.feature4']  = '텍스트 엔진: FreeType 런타임 글리프 베이킹(정렬/멀티라인 지원)';
+dict.ko['details.jin.feature5']  = '충돌 시스템: AABB/원형 콜라이더 + Spatial Hash Grid + 그룹/마스크';
+dict.ko['details.jin.feature6']  = '사운드: miniaudio 기반 재생/일시정지/태그 단위 제어';
+dict.ko['details.jin.feature7']  = '비동기 로딩: 백그라운드 리소스 로딩과 진행률 추적';
+dict.ko['details.jin.feature8']  = '디버그 드로우 & 로거: 충돌 시각화, 통합 로그 레벨';
 
-dict.ko['details.snake.archTitle'] = '아키텍처 개요';
-dict.ko['details.snake.arch1'] = 'WindowManager — GLFW/GLAD 초기화, 이벤트, 스왑/클리어';
-dict.ko['details.snake.arch2'] = 'InputManager — 키/마우스, 스크롤, 월드 좌표 변환';
-dict.ko['details.snake.arch3'] = 'SoundManager — 사운드 로딩/플레이/인스턴스 관리';
-dict.ko['details.snake.arch4'] = 'RenderManager — 리소스 레지스트리, 배칭/인스턴싱, 디버그 드로우';
-dict.ko['details.snake.arch5'] = 'StateManager — GameState 전환/업데이트/드로우';
-dict.ko['details.snake.arch6'] = 'ObjectManager — 오브젝트 수명/충돌/렌더 제출';
+dict.ko['details.jin.archTitle'] = '아키텍처 개요';
+dict.ko['details.jin.arch1'] = 'WindowManager — GLFW/GLAD 초기화, 이벤트, 스왑/클리어';
+dict.ko['details.jin.arch2'] = 'InputManager — 키/마우스, 스크롤, 월드 좌표 변환';
+dict.ko['details.jin.arch3'] = 'SoundManager — 사운드 로딩/플레이/인스턴스 관리';
+dict.ko['details.jin.arch4'] = 'RenderManager — 리소스 레지스트리, 배칭/인스턴싱, 디버그 드로우';
+dict.ko['details.jin.arch5'] = 'StateManager — GameState 전환/업데이트/드로우';
+dict.ko['details.jin.arch6'] = 'ObjectManager — 오브젝트 수명/충돌/렌더 제출';
 
-dict.ko['details.snake.p4'] = '현재도 지속적으로 업데이트 중이며, 샘플 프로젝트를 통해 실제 게임 씬에서의 렌더링·충돌·텍스트·사운드 동작을 검증했습니다.';
+dict.ko['details.jin.p4'] = '현재도 지속적으로 업데이트 중이며, 샘플 프로젝트를 통해 실제 게임 씬에서의 렌더링·충돌·텍스트·사운드 동작을 검증했습니다.';
 
-dict.ko['details.snake.badges.releaseAlt'] = '최신 릴리스';
-dict.ko['details.snake.badges.changelogAlt'] = '변경 이력';
+dict.ko['details.jin.badges.releaseAlt'] = '최신 릴리스';
+dict.ko['details.jin.badges.changelogAlt'] = '변경 이력';
 
-dict.ko['details.snake.info.title']    = '프로젝트 정보';
-dict.ko['details.snake.info.category'] = '카테고리';
-dict.ko['details.snake.info.categoryV']= '2D 게임 엔진';
-dict.ko['details.snake.info.team']     = '팀 규모';
-dict.ko['details.snake.info.teamV']    = '개발자 1명';
-dict.ko['details.snake.info.date']     = '프로젝트 기간';
-dict.ko['details.snake.info.dateV']    = '2025년 7월 ~';
-dict.ko['details.snake.info.url']      = '프로젝트 URL';
-dict.ko['details.snake.info.download'] = '프로젝트 다운로드';
+dict.ko['details.jin.info.title']    = '프로젝트 정보';
+dict.ko['details.jin.info.category'] = '카테고리';
+dict.ko['details.jin.info.categoryV']= '2D 게임 엔진';
+dict.ko['details.jin.info.team']     = '팀 규모';
+dict.ko['details.jin.info.teamV']    = '개발자 1명';
+dict.ko['details.jin.info.date']     = '프로젝트 기간';
+dict.ko['details.jin.info.dateV']    = '2025년 7월 ~';
+dict.ko['details.jin.info.url']      = '프로젝트 URL';
+dict.ko['details.jin.info.download'] = '프로젝트 다운로드';
 
   const toggle = document.querySelector('.language-toggle');
   if (!toggle) return;
